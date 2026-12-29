@@ -1,0 +1,25 @@
+{
+  "title": "Exact Rational Thermodynamic-Limit Dimer-Phase Bound g_d >= 30/47 for the 2D Spin-1/2 Shastry-Sutherland Heisenberg Model",
+  "upload_type": "dataset",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)"
+    }
+  ],
+  "description": "Exact integer dual operator certificate and standalone exact-arithmetic verification suite proving that the dimer-singlet product state |D> is the unique ground state of the 2D spin-1/2 Shastry-Sutherland Heisenberg antiferromagnet (SrCu2(BO3)2 model) with exact ground-state energy density e_0(g) = -3/8 per site throughout 0 <= g <= 30/47 (~0.63829787) on every even periodic L x L torus (L >= 4) and in the thermodynamic limit, establishing g_d >= 30/47. Includes exact tiling, SU(2) invariance, exact 128-bit integer Cholesky-Gershgorin positivity certification over all 48,619 nonvacuum S_z = 0 directions on the 18-site cluster and all 12,870 S_z = 0 directions on the 16-site 4 x 4 periodic torus, an exact uniform finite-volume spectral gap corollary Delta_L(63/100) >= 13/1000 for all even L >= 4, and an exact rational comparison proving a >= 13/376 per-site improvement over the relaxation of Huber et al. (2024, Eqs. (17) and (24)) at g = 30/47.",
+  "keywords": [
+    "Shastry-Sutherland model",
+    "SrCu2(BO3)2",
+    "quantum magnetism",
+    "Heisenberg antiferromagnet",
+    "dimer singlet phase",
+    "exact ground state",
+    "thermodynamic limit",
+    "exact rational certificate",
+    "semidefinite programming",
+    "sum-of-squares",
+    "spectral gap"
+  ]
+}

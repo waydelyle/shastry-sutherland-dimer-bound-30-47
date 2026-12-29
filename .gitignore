@@ -1,0 +1,16 @@
+# Compiled binaries and build artifacts
+verification/audit_2_positivity
+verification/audit_3_torus16
+*.o
+*.so
+*.dylib
+*.out
+*.dSYM/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS metadata
+.DS_Store
